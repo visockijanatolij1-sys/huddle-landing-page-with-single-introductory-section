@@ -1,0 +1,156 @@
+@use "variables";
+
+.wrapper{
+    max-width: 1440px;
+    margin: 0 auto;
+    min-height: 100vh;
+}
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+.header-logo{
+    margin-top: 30px;
+}
+
+.hero{
+    margin-top: 150px;
+    display: flex;
+    gap: 34px;
+}
+.hero-content{
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+.content-hero-title{
+    color: variables.$white;
+    font-size: 34px;
+
+}
+.content-hero-text{
+    color: variables.$white;
+}
+
+.content-hero-button{
+    width: 160px;
+    height: 47px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: variables.$white;
+    border-radius: 24px;
+    box-shadow: 10px 10px 10px #333;
+    color: variables.$purple;
+    cursor: pointer;
+    transition: all 0.3s ease 0s;
+}
+
+.content-hero-button:hover{
+    color: variables.$white;
+    background-color: variables.$magenta;
+}
+
+footer{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: flex-end;
+}
+
+
+.social-links{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+}
+
+.social-links a{
+    width: 40px;
+    height: 40px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid variables.$white;
+    border-radius: 50%;
+
+    color: variables.$white;
+    text-decoration: none;
+
+    transition: all 0.3s ease 0s;
+}
+
+.social-links a:hover{
+    border: 1px solid variables.$magenta;
+    color: variables.$magenta;
+
+}
+
+
+@media (max-width: 1200px) {
+    .header-logo img{
+        width: 240px;
+    }
+
+    .hero{
+        display: flex;
+        justify-content: space-between;
+    }
+    .hero-image img{
+        max-width: 560px;
+    }
+    .hero-content{
+        max-width: 330px;
+        align-items: center;
+    }
+}
+
+@media (max-width: 989px) {
+    .header-logo img{
+        width: 140px;
+    }
+    .hero{
+        margin-top: 70px;
+    }
+    .hero-image img{
+        max-width: 400px;
+    }
+    .content-hero-title{
+        font-size: 24px;
+    }
+    .content-hero-text{
+        font-size: 18px;
+    }
+    .content-hero-button{
+        width: 120px;
+        height: 37px;
+    }
+}
+
+@media (max-width:787.98px) {
+    .hero{
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .footer{
+        margin-top: 40px;
+    }
+}
+
+@media (max-width: 424.98px) {
+    .hero-image img{
+        max-width: 240px;
+    }
+    .hero-content{
+        max-width: 280px;
+    }
+    .content-hero-button{
+        width: 60%;
+    }
+}
